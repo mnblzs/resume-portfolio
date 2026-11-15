@@ -8,3 +8,15 @@ Thumbs.db
 .vscode/
 .idea/
 *.swp
+
+# 统一尺寸前的原始图片备份（本地保留，不入库）
+portfolio/imgs_orig/
+
+# Personal source documents must stay outside the public repository.
+/resume/
+/private/
+/backups/
+.env
+.env.*
+*.key
+*.pem

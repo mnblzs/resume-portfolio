@@ -1,0 +1,270 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="机器人、电源与电机驱动硬件项目作品集"><title>硬件项目作品集</title><style>
+  /* Screen styles */
+  :root{
+    --ink:#1a1f2c;
+    --muted:#5a6478;
+    --line:#e3e6ed;
+    --accent:#0a4d8c;
+    --accent-soft:#e8f0fa;
+    --bg:#f5f7fb;
+    --card:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans CN", sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.65;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:32px 24px 80px;}
+  header.cover{
+    background:linear-gradient(135deg, #0a4d8c 0%, #1a6fc0 100%);
+    color:#fff;
+    padding:36px 40px;
+    border-radius:14px;
+    box-shadow:0 8px 28px rgba(10,77,140,.18);
+    margin-bottom:28px;
+  }
+  header.cover h1{margin:0 0 8px;font-size:30px;letter-spacing:1px;}
+  header.cover .sub{font-size:14px;opacity:.92;line-height:1.9;}
+  header.cover .tags{margin-top:14px;}
+  header.cover .tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 10px;border-radius:20px;font-size:12px;margin-right:6px;margin-top:4px;}
+  h2{
+    font-size:20px;
+    color:var(--accent);
+    border-left:4px solid var(--accent);
+    padding:6px 0 6px 12px;
+    margin:34px 0 14px;
+  }
+  h3{font-size:16px;margin:18px 0 8px;color:#1a1f2c;}
+  .meta{color:var(--muted);font-size:13px;margin-bottom:6px;}
+  .role{color:var(--accent);font-weight:600;font-size:15px;margin-left:6px;}
+  section.project{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:22px 26px 18px;
+    margin-bottom:18px;
+    box-shadow:0 2px 8px rgba(0,0,0,.03);
+  }
+  ul{margin:8px 0 4px 18px;padding:0;}
+  ul li{margin:5px 0;}
+  .ach{color:var(--accent);font-weight:600;}
+  strong{color:var(--accent);}
+  .gallery{
+    display:grid;
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    gap:10px;
+    margin:14px 0 6px;
+  }
+  .gallery.gallery-2{grid-template-columns:repeat(2, minmax(0, 1fr));}
+  .gallery.gallery-4{grid-template-columns:repeat(4, minmax(0, 1fr));}
+  .gallery figure{margin:0;text-align:center;min-width:0;overflow:hidden;}
+  .gallery img{
+    width:100%;
+    max-width:100%;
+    height:160px;
+    object-fit:contain;
+    border:1px solid var(--line);
+    border-radius:6px;
+    background:#fafbfd;
+    box-sizing:border-box;
+  }
+  .gallery figcaption{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4;}
+  .overview{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:20px 24px;
+    margin-bottom:18px;
+    box-shadow:0 2px 8px rgba(0,0,0,.03);
+  }
+  .overview p{margin:6px 0 14px;color:var(--muted);font-size:14px;line-height:1.85;}
+  .index-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+  .index-item{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:#fafbfd;}
+  .index-item .idx{font-size:18px;font-weight:700;color:var(--accent);min-width:28px;text-align:center;}
+  .index-item .it-body{display:flex;flex-direction:column;}
+  .index-item b{font-size:14px;color:var(--ink);font-weight:600;}
+  .index-item span{font-size:12px;color:var(--muted);margin-top:2px;}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+  .card-item{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 14px;
+    font-size:13px;
+  }
+  .card-item b{color:var(--accent);display:block;margin-bottom:4px;}
+  .skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+  .skill-item{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:13px;}
+  .skill-item b{color:var(--accent);display:block;margin-bottom:4px;}
+  .award-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 18px;font-size:13px;}
+  .award-grid div::before{content:"• ";color:var(--accent);font-weight:bold;}
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px;}
+
+  /* Print / PDF — make pages flow like the HTML, no half-empty pages */
+  @page{size:A4;margin:12mm 12mm 14mm 12mm;}
+  @media print{
+    body{background:#fff;}
+    .wrap{max-width:100%;padding:0;}
+    header.cover{
+      box-shadow:none;border-radius:0;
+      padding:16px 20px;margin-bottom:10px;
+      page-break-after:avoid;
+    }
+    .overview{
+      box-shadow:none;border-radius:0;
+      padding:12px 16px;margin-bottom:8px;
+      page-break-inside:avoid;break-inside:avoid;
+    }
+    /* Keep each project's text + images together on one page */
+    section.project{
+      box-shadow:none;border-radius:0;
+      padding:7px 14px;margin-bottom:5px;
+      break-inside:avoid;page-break-inside:avoid;
+    }
+    /* Force project ① to always start on page 2 (after cover + overview) */
+    section.project:first-of-type{
+      break-before:page;page-break-before:page;
+    }
+    /* Headings stay with following content */
+    h2{page-break-after:avoid;break-after:avoid-page;margin:7px 0 3px;font-size:16px;}
+    h3{page-break-after:avoid;break-after:avoid-page;margin:6px 0 3px;font-size:13.5px;}
+    /* Keep atomic units (figures, list items, cards) from being split mid-element */
+    .gallery figure{
+      break-inside:avoid;page-break-inside:avoid;
+    }
+    .gallery{
+      grid-template-columns:repeat(3, minmax(0, 1fr));
+      gap:5px;margin:6px 0 2px;
+    }
+    .gallery.gallery-2{grid-template-columns:repeat(2, minmax(0, 1fr));}
+    .gallery.gallery-4{grid-template-columns:repeat(4, minmax(0, 1fr));}
+    .gallery img{height:56px;max-width:100%;box-sizing:border-box;object-fit:contain;background:#fafbfd;}
+    /* Ensure figures never overflow their cells */
+    .gallery figure{max-width:100%;min-width:0;overflow:hidden;}
+    ul li{break-inside:avoid;page-break-inside:avoid;}
+    .ach{break-inside:avoid;page-break-inside:avoid;}
+    .skill-item,.card-item{break-inside:avoid;page-break-inside:avoid;}
+    .index-item{break-inside:avoid;page-break-inside:avoid;}
+    /* Tighter cards so the school-experience section can fit alongside awards */
+    .skill-item,.card-item{padding:9px 12px;font-size:12.5px;line-height:1.5;}
+    .skill-item b,.card-item b{margin-bottom:3px;font-size:13px;}
+    .award-grid{font-size:12.5px;gap:5px 18px;line-height:1.55;}
+    /* Keep footer attached to the last content page */
+    footer{break-before:avoid;page-break-before:avoid;margin-top:14px;}
+    /* Tighter meta line */
+    .meta{margin-bottom:4px;}
+    .gallery figcaption{font-size:10px;margin-top:2px;}
+    .project ul{margin:3px 0 2px;}
+    .project li{margin:0 0;line-height:1.34;}
+    .project p{margin:3px 0;}
+    /* Slightly tighter body line-height for print */
+    body{line-height:1.38;}
+  }
+
+table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #dce3ed;padding:10px;vertical-align:top}th{background:#e8f0fa}td img{width:100%;max-width:300px;height:auto}a{color:#0a4d8c}h1{font-size:30px}p{overflow-wrap:anywhere}@media(max-width:600px){.wrap{padding:20px 12px}table{font-size:12px}td,th{padding:6px}}</style></head><body><main class="wrap"><h1>硬件项目作品集</h1>
+<p>机器人 · 电源管理 · 嵌入式控制 · 电机驱动</p>
+<p>本作品集按技术项目组织，展示硬件系统、PCB设计、实物与调试工作。</p>
+<p>邮箱：<a href="mailto:2030146103@qq.com">2030146103@qq.com</a> ｜ QQ：2030146103</p>
+<h2>作品概览</h2>
+<table>
+<tr><th>项目</th><th>技术方向</th></tr>
+<tr><td>双臂机器人与可移动底盘</td><td>整机供电、下位机、接口与线束</td></tr>
+<tr><td>下肢外骨骼硬件系统</td><td>电机电调、IMU、编码器与PCB/FPC</td></tr>
+<tr><td>RoboMaster 步兵机器人</td><td>机器人电源、主控板与CAN通信</td></tr>
+<tr><td>RoboMaster 工程机器人</td><td>整机电气、主控与执行器驱动</td></tr>
+<tr><td>工训太阳能小车</td><td>升压充电、储能保护与有刷电机驱动</td></tr>
+<tr><td>灰度循迹与IMU惯性导航小车</td><td>控制板、电源树、灰度与IMU接口</td></tr>
+<tr><td>基于ODrive的FOC驱动器</td><td>STM32F407、DRV8303与三相全桥</td></tr>
+</table>
+<h2>01 · 双臂机器人与可移动底盘</h2>
+<p>• 负责基于 OpenArm 项目开发的机器人及其衍生型号硬件系统搭建，覆盖主控、电源、传感器接口、线束装配与测试验证全链路，输出硬件设计文档并支撑批量生产。</p>
+<p>• 参与机器人 SoC 主控板选型与底板外围硬件设计（对外高速接口、DDR3 等），实现 24V 锂电管理、电流分配与断电制动方案；负责单板转产与量产维护、问题定位。</p>
+<p>• 负责具身智能机器人可移动底盘与外骨骼遥操等项目的硬件开发，构建多传感器融合硬件架构，完成 IMU、关节编码器硬件模块设计与深度相机、激光雷达接口电路设计。</p>
+<p>• 制定整机线束规范与接插件选型标准，输出装配 SOP；建立硬件测试体系（电源纹波、温升、可靠性）与信号完整性优化，建立产线出货测试并完成小批量生产交付。</p>
+<p><b>硬件设计图</b></p>
+<table>
+<tr><th>机器人整机电源 + 下位机控制</th><th>电池电量显示 + 功率开关</th><th>USB 3.0 信号整形</th></tr>
+<tr><td><a href="imgs/full/img_17.png"><img src="imgs/img_17.png" width="300"></a></td><td><a href="imgs/full/img_18.png"><img src="imgs/img_18.png" width="300"></a></td><td><a href="imgs/full/img_19.png"><img src="imgs/img_19.png" width="300"></a></td></tr>
+<tr><td>整机电源树与下位机控制</td><td>电量显示 / 功率开关板</td><td>Redriver 整形电路</td></tr>
+</table>
+<p>点击图片可查看高清PCB设计图。</p>
+<h2>02 · 下肢外骨骼硬件系统</h2>
+<p>• 参与消费级下肢运动外骨骼硬件研发与系统集成，负责无刷关节电机电调模块、IMU 传感器、电机磁编码器等 PCB / FPC 硬件模块开发与优化，参与方案制定到样机制作等关键流程，了解外骨骼设备小型化与轻量化布局需求。</p>
+<p>• 协助推动产品由样品进入试量产阶段，输出硬件 BOM 与生产文件，对接 PCB 板厂与供料商并跟进生产流程；编写技术文档与 SOP，确保生产交付符合设计规范。</p>
+<p>• 负责单板硬件测试与可靠性测试，参与整机低功耗、效率及信号完整性（SI）等关键性能测试，输出测试报告并推动问题定位，完成硬件风险评估与优化方案攻关。</p>
+<h2>03 · RoboMaster 步兵机器人</h2>
+<p><b>项目概述</b>：一款竞技类步兵机器人的完整硬件系统开发，覆盖电源架构、主控板、PCB 布局、通信网络与控制链路全流程。</p>
+<p><b>技术内容</b>：</p>
+<p>• <b>电源架构</b>：以 6S 锂电池 + 超级电容模组构建混合动力系统，满足底盘电机瞬时大功率需求，提升动态响应与稳定性。</p>
+<p>• <b>核心模块</b>：参与研发基于 STM32F4 的 4 层主控板与大功率超级电容管理模块，完成原理图、PCB 至调试验证；集成 9轴 IMU 与关节磁编码器。</p>
+<p>• <b>驱动与通信</b>：参与电机选型与舵轮 / 全向轮底盘设计，通过 CAN 总线与串口构建分布式通信网络。</p>
+<p>• <b>系统集成</b>：集成 IMU 与导电滑环实现云台 360° 无限位旋转与自瞄；与软件 / 机械团队联调，实现全向移动、视觉追踪与自动发射。</p>
+<h3>实物 / 硬件图</h3>
+<table>
+<tr><th>整机</th><th>主控板 PCB</th></tr>
+<tr><td><img src="imgs/img_01.png" width="300"></td><td><img src="imgs/img_02.png" width="300"></td></tr>
+<tr><td>步兵机器人整机</td><td>4 层主控板 PCB</td></tr>
+</table>
+<table>
+<tr><th>线束测试治具</th><th>机器人电源板</th></tr>
+<tr><td><img src="imgs/img_04.png" width="300"></td><td><img src="imgs/img_05.png" width="300"></td></tr>
+<tr><td>线束测试治具</td><td>机器人电源板</td></tr>
+</table>
+<h2>04 · RoboMaster 工程机器人</h2>
+<p><b>项目概述</b>：麦克纳姆轮底盘 + 龙门架 + 多自由度机械臂搬运机器人的整机电气系统规划与核心硬件开发。</p>
+<p><b>技术内容</b>：</p>
+<p>• <b>系统架构</b>：主导设计整机电源分配、通信拓扑（CAN / RS485 / 串口）与传感器布局，制定主控 / 执行器 / 外设的电气接口标准，提升模块化与可维护性。</p>
+<p>• <b>核心模块</b>：研发基于 STM32F407 的车载主控板，集成光耦隔离 3 路 NMOS 气泵驱动模块、磁编码器等。</p>
+<p>• <b>磁编码器 FOC 驱动器</b>：设计关节磁编码器（3D 渲染见下图），用于关节 / 轮毂电机矢量控制。</p>
+<p>• <b>整机控制</b>：电气系统驱动麦轮底盘、龙门架与 4 自由度机械臂；通过负压吸取与遥控实现物体全向抓取 - 转运 - 放置自动化。</p>
+<h3>实物 / 硬件图</h3>
+<table>
+<tr><th>工程机器人整车</th><th>工程机器人主控板</th><th>车载主控板 PCB</th></tr>
+<tr><td><img src="imgs/img_06.png" width="300"></td><td><img src="imgs/img_07.png" width="300"></td><td><img src="imgs/img_08.png" width="300"></td></tr>
+<tr><td>工程机器人整车</td><td>工程机器人主控板</td><td>车载主控板 PCB</td></tr>
+</table>
+<table>
+<tr><th>NMOS 气泵驱动 / 电源</th><th>关节磁编码器</th></tr>
+<tr><td><img src="imgs/img_09.png" width="300"></td><td><img src="imgs/img_10.png" width="300"></td></tr>
+<tr><td>电源 / 气泵驱动</td><td>关节磁编码器</td></tr>
+</table>
+<h2>05 · 工训太阳能小车</h2>
+<p><b>项目概述</b>：一款采用太阳能充电与超级电容储能的小车硬件方案。</p>
+<p><b>技术内容</b>：</p>
+<p>• <b>能源管理</b>：设计太阳能能量转换系统。CN3305 充电 IC 对超级电容组进行高效充电，电容组采用被动均衡保证安全；Buck-Boost 电路输出稳定电压为控制与驱动供电。</p>
+<p>• <b>控制与驱动</b>：主控 STM32F103 + DRV8837 驱动有刷电机。</p>
+<p>• <b>功能集成</b>：集成 NFC 读卡与语音模块，实现场地信息识别与语音播报。</p>
+<h3>实物 / 硬件图</h3>
+<table>
+<tr><th>扩展板</th><th>电容充电电路</th><th>超级电容模组</th></tr>
+<tr><td><img src="imgs/img_11.png" width="300"></td><td><img src="imgs/img_12.png" width="300"></td><td><img src="imgs/img_13.png" width="300"></td></tr>
+<tr><td>扩展板 PCB</td><td>电容充电电路</td><td>超级电容储能模组</td></tr>
+</table>
+<h2>06 · 灰度循迹与IMU惯性导航小车</h2>
+<p><b>项目概述</b>：基于 TI MSPM0G3507 的循迹与惯性导航小车硬件系统开发，负责中控核心板、系统扩展板、IMU 等模块的硬件设计。</p>
+<p><b>技术内容</b>：</p>
+<p>• <b>核心板与扩展板设计</b>：参与设计中控核心板，主导开发系统扩展板（集成 DCDC-LDO 电源树、CAN 通信、IMU），为系统提供稳定供电、可靠通信与精准姿态感知。</p>
+<p>• <b>最小系统板</b>：以 MSPM0G3507 为核心的硬件基础平台，整合供电、通信与栅极驱动 / 三相全桥驱动电路，作为运动控制与驱动的硬件底层。</p>
+<p>• <b>传感与驱动集成</b>：集成 5 路灰度传感器阵列，进行电机与驱动选型，实现精准路径识别、惯性导航与闭环运动控制。</p>
+<p>• <b>系统调试与优化</b>：完成硬件设计，参与算法参数整定，保障小车在复杂赛道下稳定高速运行。</p>
+<h3>实物 / 硬件图</h3>
+<table>
+<tr><th>扩展板</th><th>最小系统板</th><th>最小系统板</th></tr>
+<tr><td><img src="imgs/img_14.png" width="300"></td><td><img src="imgs/img_15.png" width="300"></td><td><img src="imgs/img_16.png" width="300"></td></tr>
+<tr><td>扩展板 PCB</td><td>最小系统板（控制核心板）</td><td>最小系统板</td></tr>
+</table>
+<h2>07 · 基于ODrive的FOC驱动器</h2>
+<p><b>项目概述</b>：参考开源方案设计开发无刷电机高性能矢量控制（FOC）驱动器硬件，覆盖控制 / 驱动 / 功率三级架构。</p>
+<p><b>技术内容</b>：</p>
+<p>• <b>架构设计</b>：「STM32F407 控制核心 → DRV8303 栅极驱动 → 6 颗 NMOS 三相全桥」三级功率架构。</p>
+<p>• <b>电路设计</b>：12–24V 输入，集成缓启动与过压 / 过流保护；基于 DRV8303 设计栅极驱动，6 颗 NMOS 搭建三相全桥功率电路。</p>
+<p>• <b>信号处理</b>：霍尔传感器实现电机位置反馈，结合相电流采样与 CMSIS-DSP 运算实现有感 FOC 实时控制。</p>
+<p>• <b>性能指标</b>：支持 24V 输入，完成原理图到 PCB 设计并开展驱动性能测试与优化。</p>
+<h2>资料说明</h2>
+<p>本仓库用于硬件项目展示。图文展示不等于提供完整设计源文件，也不代表所有项目采用相同开源许可。作品展示内容保留原有权利，第三方项目与资料遵循其原授权。</p>
+<h2>联系方式</h2>
+<p>邮箱：<a href="mailto:2030146103@qq.com">2030146103@qq.com</a> ｜ QQ：2030146103</p></main></body></html>
