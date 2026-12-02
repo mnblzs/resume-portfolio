@@ -1,0 +1,273 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Hardware project portfolio: robotics, power and motor drive"><title>Hardware Project Portfolio</title><style>
+  /* Screen styles */
+  :root{
+    --ink:#1a1f2c;
+    --muted:#5a6478;
+    --line:#e3e6ed;
+    --accent:#0a4d8c;
+    --accent-soft:#e8f0fa;
+    --bg:#f5f7fb;
+    --card:#ffffff;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans CN", sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.65;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:32px 24px 80px;}
+  header.cover{
+    background:linear-gradient(135deg, #0a4d8c 0%, #1a6fc0 100%);
+    color:#fff;
+    padding:36px 40px;
+    border-radius:14px;
+    box-shadow:0 8px 28px rgba(10,77,140,.18);
+    margin-bottom:28px;
+  }
+  header.cover h1{margin:0 0 8px;font-size:30px;letter-spacing:1px;}
+  header.cover .sub{font-size:14px;opacity:.92;line-height:1.9;}
+  header.cover .tags{margin-top:14px;}
+  header.cover .tag{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:4px 10px;border-radius:20px;font-size:12px;margin-right:6px;margin-top:4px;}
+  h2{
+    font-size:20px;
+    color:var(--accent);
+    border-left:4px solid var(--accent);
+    padding:6px 0 6px 12px;
+    margin:34px 0 14px;
+  }
+  h3{font-size:16px;margin:18px 0 8px;color:#1a1f2c;}
+  .meta{color:var(--muted);font-size:13px;margin-bottom:6px;}
+  .role{color:var(--accent);font-weight:600;font-size:15px;margin-left:6px;}
+  section.project{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:22px 26px 18px;
+    margin-bottom:18px;
+    box-shadow:0 2px 8px rgba(0,0,0,.03);
+  }
+  ul{margin:8px 0 4px 18px;padding:0;}
+  ul li{margin:5px 0;}
+  .ach{color:var(--accent);font-weight:600;}
+  strong{color:var(--accent);}
+  .gallery{
+    display:grid;
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    gap:10px;
+    margin:14px 0 6px;
+  }
+  .gallery.gallery-2{grid-template-columns:repeat(2, minmax(0, 1fr));}
+  .gallery.gallery-4{grid-template-columns:repeat(4, minmax(0, 1fr));}
+  .gallery figure{margin:0;text-align:center;min-width:0;overflow:hidden;}
+  .gallery img{
+    width:100%;
+    max-width:100%;
+    height:160px;
+    object-fit:contain;
+    border:1px solid var(--line);
+    border-radius:6px;
+    background:#fafbfd;
+    box-sizing:border-box;
+  }
+  .gallery figcaption{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.4;}
+  .overview{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:20px 24px;
+    margin-bottom:18px;
+    box-shadow:0 2px 8px rgba(0,0,0,.03);
+  }
+  .overview p{margin:6px 0 14px;color:var(--muted);font-size:14px;line-height:1.85;}
+  .index-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+  .index-item{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:#fafbfd;}
+  .index-item .idx{font-size:18px;font-weight:700;color:var(--accent);min-width:28px;text-align:center;}
+  .index-item .it-body{display:flex;flex-direction:column;}
+  .index-item b{font-size:14px;color:var(--ink);font-weight:600;}
+  .index-item span{font-size:12px;color:var(--muted);margin-top:2px;}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+  .card-item{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:12px 14px;
+    font-size:13px;
+  }
+  .card-item b{color:var(--accent);display:block;margin-bottom:4px;}
+  .skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+  .skill-item{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;font-size:13px;}
+  .skill-item b{color:var(--accent);display:block;margin-bottom:4px;}
+  .award-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 18px;font-size:13px;}
+  .award-grid div::before{content:"• ";color:var(--accent);font-weight:bold;}
+  footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px;}
+
+  /* Print / PDF — make pages flow like the HTML, no half-empty pages */
+  @page{size:A4;margin:12mm 12mm 14mm 12mm;}
+  @media print{
+    body{background:#fff;}
+    .wrap{max-width:100%;padding:0;}
+    header.cover{
+      box-shadow:none;border-radius:0;
+      padding:16px 20px;margin-bottom:10px;
+      page-break-after:avoid;
+    }
+    .overview{
+      box-shadow:none;border-radius:0;
+      padding:12px 16px;margin-bottom:8px;
+      page-break-inside:avoid;break-inside:avoid;
+    }
+    /* Keep each project's text + images together on one page */
+    section.project{
+      box-shadow:none;border-radius:0;
+      padding:7px 14px;margin-bottom:5px;
+      break-inside:avoid;page-break-inside:avoid;
+    }
+    /* Force project ① to always start on page 2 (after cover + overview) */
+    section.project:first-of-type{
+      break-before:page;page-break-before:page;
+    }
+    /* Headings stay with following content */
+    h2{page-break-after:avoid;break-after:avoid-page;margin:7px 0 3px;font-size:16px;}
+    h3{page-break-after:avoid;break-after:avoid-page;margin:6px 0 3px;font-size:13.5px;}
+    /* Keep atomic units (figures, list items, cards) from being split mid-element */
+    .gallery figure{
+      break-inside:avoid;page-break-inside:avoid;
+    }
+    .gallery{
+      grid-template-columns:repeat(3, minmax(0, 1fr));
+      gap:5px;margin:6px 0 2px;
+    }
+    .gallery.gallery-2{grid-template-columns:repeat(2, minmax(0, 1fr));}
+    .gallery.gallery-4{grid-template-columns:repeat(4, minmax(0, 1fr));}
+    .gallery img{height:56px;max-width:100%;box-sizing:border-box;object-fit:contain;background:#fafbfd;}
+    /* Ensure figures never overflow their cells */
+    .gallery figure{max-width:100%;min-width:0;overflow:hidden;}
+    ul li{break-inside:avoid;page-break-inside:avoid;}
+    .ach{break-inside:avoid;page-break-inside:avoid;}
+    .skill-item,.card-item{break-inside:avoid;page-break-inside:avoid;}
+    .index-item{break-inside:avoid;page-break-inside:avoid;}
+    /* Tighter cards so the school-experience section can fit alongside awards */
+    .skill-item,.card-item{padding:9px 12px;font-size:12.5px;line-height:1.5;}
+    .skill-item b,.card-item b{margin-bottom:3px;font-size:13px;}
+    .award-grid{font-size:12.5px;gap:5px 18px;line-height:1.55;}
+    /* Keep footer attached to the last content page */
+    footer{break-before:avoid;page-break-before:avoid;margin-top:14px;}
+    /* Tighter meta line */
+    .meta{margin-bottom:4px;}
+    .gallery figcaption{font-size:10px;margin-top:2px;}
+    .project ul{margin:3px 0 2px;}
+    .project li{margin:0 0;line-height:1.34;}
+    .project p{margin:3px 0;}
+    /* Slightly tighter body line-height for print */
+    body{line-height:1.38;}
+  }
+
+table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #dce3ed;padding:10px;vertical-align:top}th{background:#e8f0fa}td img{width:100%;max-width:300px;height:auto}a{color:#0a4d8c}h1{font-size:30px}p{overflow-wrap:anywhere}@media(max-width:600px){.wrap{padding:20px 12px}table{font-size:12px}td,th{padding:6px}}.lang{margin:6px 0 14px;font-size:13px;color:#0a4d8c;font-weight:600}.lang a{color:#0a4d8c}
+</style></head><body><main class="wrap">
+<p class="lang"><a href="portfolio.html">简体中文</a> | <strong>English</strong></p>
+<h1>Hardware Project Portfolio</h1>
+<p>Robotics · Power Management · Embedded Control · Motor Drive</p>
+<p>This portfolio is organized by technical project and presents hardware systems, PCB designs, physical builds and debug work.</p>
+<p>Email: <a href="mailto:2030146103@qq.com">2030146103@qq.com</a> | QQ: 2030146103</p>
+<h2>Overview</h2>
+<table>
+<tr><th>Project</th><th>Technical focus</th></tr>
+<tr><td>Dual-arm robot and mobile base</td><td>System power, low-level controller, interfaces and harnesses</td></tr>
+<tr><td>Lower-limb exoskeleton hardware</td><td>Motor ESCs, IMU, encoders and PCB / FPC</td></tr>
+<tr><td>RoboMaster infantry robot</td><td>Robot power, main control board and CAN communication</td></tr>
+<tr><td>RoboMaster engineering robot</td><td>System electrical design, main control and actuator drive</td></tr>
+<tr><td>Engineering-training solar car</td><td>Boost charging, storage protection and brushed motor drive</td></tr>
+<tr><td>Line-following and IMU inertial-navigation car</td><td>Control board, power tree, grayscale and IMU interfaces</td></tr>
+<tr><td>ODrive-based FOC driver</td><td>STM32F407, DRV8303 and three-phase full bridge</td></tr>
+</table>
+<h2>01 · Dual-Arm Robot and Mobile Base</h2>
+<p>• Built the hardware systems for a robot developed from the OpenArm project and its derived models, covering the full chain of main control, power, sensor interfaces, harness assembly, test and validation; produced hardware design documentation and supported volume production.</p>
+<p>• Participated in SoC main-board selection and carrier-board peripheral hardware design (external high-speed interfaces, DDR3, etc.), implementing 24 V lithium battery management, current distribution and a power-off braking scheme; responsible for board production transfer, volume-production maintenance and fault localization.</p>
+<p>• Led hardware development for the mobile base of an embodied-intelligence robot and exoskeleton teleoperation projects, building a multi-sensor fusion hardware architecture; designed IMU and joint-encoder hardware modules and interface circuits for depth cameras and LiDAR.</p>
+<p>• Defined system-level harness specifications and connector selection standards and produced assembly SOPs; established a hardware test system (power ripple, thermal rise, reliability) and signal-integrity improvements, set up production-line outgoing tests and delivered small-batch production.</p>
+<p><b>Hardware design images</b></p>
+<table>
+<tr><th>Robot system power + low-level control</th><th>Battery level display + power switch</th><th>USB 3.0 signal conditioning</th></tr>
+<tr><td><a href="imgs/full/img_17.png"><img src="imgs/img_17.png" width="300"></a></td><td><a href="imgs/full/img_18.png"><img src="imgs/img_18.png" width="300"></a></td><td><a href="imgs/full/img_19.png"><img src="imgs/img_19.png" width="300"></a></td></tr>
+<tr><td>System power tree and low-level control</td><td>Level display / power switch board</td><td>Redriver conditioning circuit</td></tr>
+</table>
+<p>Click an image to view the high-resolution PCB design.</p>
+<h2>02 · Lower-Limb Exoskeleton Hardware System</h2>
+<p>• Participated in hardware R&amp;D and system integration for a consumer lower-limb motion exoskeleton; developed and optimized PCB / FPC hardware modules including brushless joint-motor ESCs, IMU sensors and motor magnetic encoders; took part in key stages from concept definition to prototype build, and gained an understanding of miniaturization and lightweight layout requirements for exoskeleton devices.</p>
+<p>• Helped move the product from prototype to trial production: produced the hardware BOM and manufacturing files, coordinated with PCB fab and component suppliers, followed up the production process, and wrote technical documentation and SOPs to ensure production deliveries matched design specifications.</p>
+<p>• Responsible for single-board hardware and reliability testing; participated in key system-level performance tests for low power consumption, efficiency and signal integrity (SI), produced test reports, drove fault localization, and completed hardware risk assessment and optimization work.</p>
+<h2>03 · RoboMaster Infantry Robot</h2>
+<p><b>Project overview</b>: Full hardware system development for a competitive infantry robot, covering power architecture, main control board, PCB layout, communication network and control chain.</p>
+<p><b>Technical content</b>:</p>
+<p>• <b>Power architecture</b>: a hybrid power system built from a 6S LiPo pack plus a supercapacitor module, meeting the instantaneous high-power demand of chassis motors and improving dynamic response and stability.</p>
+<p>• <b>Core modules</b>: participated in developing an STM32F4-based 4-layer main control board and a high-power supercapacitor management module, from schematic and PCB through bring-up and validation; integrated a 9-axis IMU and joint magnetic encoders.</p>
+<p>• <b>Drive and communication</b>: participated in motor selection and steering-wheel / omni-wheel chassis design, building a distributed communication network over CAN bus and UART.</p>
+<p>• <b>System integration</b>: integrated the IMU and a slip ring to give the gimbal 360° unlimited rotation and auto-aim; worked with software and mechanical teams on system integration for omnidirectional movement, visual tracking and automatic firing.</p>
+<h3>Hardware Photos</h3>
+<table>
+<tr><th>Complete robot</th><th>Main control board PCB</th></tr>
+<tr><td><img src="imgs/img_01.png" width="300"></td><td><img src="imgs/img_02.png" width="300"></td></tr>
+<tr><td>Infantry robot</td><td>4-layer main control board PCB</td></tr>
+</table>
+<table>
+<tr><th>Harness test fixture</th><th>Robot power board</th></tr>
+<tr><td><img src="imgs/img_04.png" width="300"></td><td><img src="imgs/img_05.png" width="300"></td></tr>
+<tr><td>Harness test fixture</td><td>Robot power board</td></tr>
+</table>
+<h2>04 · RoboMaster Engineering Robot</h2>
+<p><b>Project overview</b>: System-level electrical planning and core hardware development for a Mecanum-wheel chassis + gantry + multi-DOF manipulator handling robot.</p>
+<p><b>Technical content</b>:</p>
+<p>• <b>System architecture</b>: led the design of system power distribution, communication topology (CAN / RS485 / UART) and sensor placement; defined electrical interface standards for main controller / actuators / peripherals to improve modularity and maintainability.</p>
+<p>• <b>Core modules</b>: developed an STM32F407-based on-board main control board integrating three opto-isolated NMOS air-pump driver channels, magnetic encoders and more.</p>
+<p>• <b>Magnetic-encoder FOC driver</b>: designed a joint magnetic encoder (3D render below) for field-oriented control of joint / hub motors.</p>
+<p>• <b>System control</b>: the electrical system drives the Mecanum chassis, gantry and 4-DOF arm; vacuum suction and remote control automate omnidirectional pick – transfer – place of objects.</p>
+<h3>Hardware Photos</h3>
+<table>
+<tr><th>Engineering robot</th><th>Engineering robot main board</th><th>On-board main control PCB</th></tr>
+<tr><td><img src="imgs/img_06.png" width="300"></td><td><img src="imgs/img_07.png" width="300"></td><td><img src="imgs/img_08.png" width="300"></td></tr>
+<tr><td>Engineering robot</td><td>Engineering robot main board</td><td>On-board main control PCB</td></tr>
+</table>
+<table>
+<tr><th>NMOS air-pump driver / power</th><th>Joint magnetic encoder</th></tr>
+<tr><td><img src="imgs/img_09.png" width="300"></td><td><img src="imgs/img_10.png" width="300"></td></tr>
+<tr><td>Power / air-pump driver</td><td>Joint magnetic encoder</td></tr>
+</table>
+<h2>05 · Engineering-Training Solar Car</h2>
+<p><b>Project overview</b>: A car hardware solution using solar charging and supercapacitor energy storage.</p>
+<p><b>Technical content</b>:</p>
+<p>• <b>Energy management</b>: designed the solar energy conversion system. A CN3305 charging IC efficiently charges the supercapacitor bank, which uses passive balancing for safety; a Buck-Boost circuit provides a stable supply for control and drive.</p>
+<p>• <b>Control and drive</b>: STM32F103 host plus DRV8837 brushed motor driver.</p>
+<p>• <b>Function integration</b>: integrated an NFC card reader and voice module for course-information recognition and voice announcements.</p>
+<h3>Hardware Photos</h3>
+<table>
+<tr><th>Expansion board</th><th>Capacitor charging circuit</th><th>Supercapacitor module</th></tr>
+<tr><td><img src="imgs/img_11.png" width="300"></td><td><img src="imgs/img_12.png" width="300"></td><td><img src="imgs/img_13.png" width="300"></td></tr>
+<tr><td>Expansion board PCB</td><td>Capacitor charging circuit</td><td>Supercapacitor storage module</td></tr>
+</table>
+<h2>06 · Line-Following and IMU Inertial-Navigation Car</h2>
+<p><b>Project overview</b>: Hardware system development for a line-following and inertial-navigation car based on the TI MSPM0G3507; responsible for the central control core board, system expansion board, IMU and other modules.</p>
+<p><b>Technical content</b>:</p>
+<p>• <b>Core and expansion boards</b>: participated in designing the central control core board and led development of the system expansion board (integrating a DCDC-LDO power tree, CAN communication and IMU), providing stable power, reliable communication and accurate attitude sensing.</p>
+<p>• <b>Minimum-system board</b>: an MSPM0G3507-based hardware platform combining supply, communication and gate-drive / three-phase full-bridge circuitry as the hardware foundation for motion control and drive.</p>
+<p>• <b>Sensing and drive integration</b>: integrated a 5-channel grayscale sensor array and selected motors and drivers to achieve accurate path recognition, inertial navigation and closed-loop motion control.</p>
+<p>• <b>System debug and optimization</b>: completed the hardware design and participated in algorithm parameter tuning to keep the car running stably at speed on complex tracks.</p>
+<h3>Hardware Photos</h3>
+<table>
+<tr><th>Expansion board</th><th>Minimum-system board</th><th>Minimum-system board</th></tr>
+<tr><td><img src="imgs/img_14.png" width="300"></td><td><img src="imgs/img_15.png" width="300"></td><td><img src="imgs/img_16.png" width="300"></td></tr>
+<tr><td>Expansion board PCB</td><td>Minimum-system board (control core)</td><td>Minimum-system board</td></tr>
+</table>
+<h2>07 · ODrive-Based FOC Driver</h2>
+<p><b>Project overview</b>: High-performance field-oriented control (FOC) driver hardware for brushless motors, developed with reference to an open-source design and covering a control / drive / power three-stage architecture.</p>
+<p><b>Technical content</b>:</p>
+<p>• <b>Architecture</b>: a three-stage power chain of "STM32F407 control core → DRV8303 gate driver → 6 NMOS three-phase full bridge".</p>
+<p>• <b>Circuit design</b>: 12–24 V input with soft-start and overvoltage / overcurrent protection; DRV8303-based gate driving and a three-phase full bridge built from six NMOS devices.</p>
+<p>• <b>Signal processing</b>: Hall sensors for motor position feedback, combined with phase-current sampling and CMSIS-DSP computation for real-time sensored FOC.</p>
+<p>• <b>Performance</b>: supports 24 V input; completed schematic-to-PCB design and carried out drive performance testing and optimization.</p>
+<h2>Notes on Materials</h2>
+<p>This repository is for hardware project display. An illustrated showcase does not mean complete design source files are provided, nor that all projects use the same open-source license. Portfolio showcase content retains its original rights; third-party projects and materials remain under their original licenses.</p>
+<h2>Contact</h2>
+<p>Email: <a href="mailto:2030146103@qq.com">2030146103@qq.com</a> | QQ: 2030146103</p></main></body></html>
