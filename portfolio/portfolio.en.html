@@ -195,10 +195,23 @@ table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #
 <tr><td>System power tree and low-level control</td><td>Level display / power switch board</td><td>Redriver conditioning circuit</td></tr>
 </table>
 <p>Click an image to view the high-resolution PCB design.</p>
+
+<p><b>Schematic</b></p>
+<table>
+<tr><th>USB 3.0 ReDriver board (V1.0)</th></tr>
+<tr><td><a href="https://github.com/mnblzs/usb3-redriver-pi3eqx7502/blob/main/hardware/schematic.pdf"><img src="https://raw.githubusercontent.com/mnblzs/usb3-redriver-pi3eqx7502/main/hardware/schematic.svg" width="440" alt="USB 3.0 ReDriver board schematic V1.0 showing bidirectional SSTX / SSRX lanes, VBUS and 3V3 rails, and strap configuration"></a></td></tr>
+<tr><td>SSTX / SSRX bidirectional lanes, VBUS and 3V3 rails, strap configuration (click to open PDF)</td></tr>
+</table>
 <h2>02 · Lower-Limb Exoskeleton Hardware System</h2>
 <p>• Participated in hardware R&amp;D and system integration for a consumer lower-limb motion exoskeleton; developed and optimized PCB / FPC hardware modules including brushless joint-motor ESCs, IMU sensors and motor magnetic encoders; took part in key stages from concept definition to prototype build, and gained an understanding of miniaturization and lightweight layout requirements for exoskeleton devices.</p>
 <p>• Helped move the product from prototype to trial production: produced the hardware BOM and manufacturing files, coordinated with PCB fab and component suppliers, followed up the production process, and wrote technical documentation and SOPs to ensure production deliveries matched design specifications.</p>
 <p>• Responsible for single-board hardware and reliability testing; participated in key system-level performance tests for low power consumption, efficiency and signal integrity (SI), produced test reports, drove fault localization, and completed hardware risk assessment and optimization work.</p>
+<h3>Schematic / 3D Render</h3>
+<table>
+<tr><th>Schematic: joint ESC and sensing modules</th><th>3D render: joint ESC board</th></tr>
+<tr><td>To be added · <code>imgs/img_20.png</code><br>Joint ESC / IMU / magnetic encoder schematic</td><td>To be added · <code>imgs/img_21.png</code><br>PCB 3D render</td></tr>
+</table>
+
 <h2>03 · RoboMaster Infantry Robot</h2>
 <p><b>Project overview</b>: Full hardware system development for a competitive infantry robot, covering power architecture, main control board, PCB layout, communication network and control chain.</p>
 <p><b>Technical content</b>:</p>
@@ -267,6 +280,12 @@ table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #
 <p>• <b>Circuit design</b>: 12–24 V input with soft-start and overvoltage / overcurrent protection; DRV8303-based gate driving and a three-phase full bridge built from six NMOS devices.</p>
 <p>• <b>Signal processing</b>: Hall sensors for motor position feedback, combined with phase-current sampling and CMSIS-DSP computation for real-time sensored FOC.</p>
 <p>• <b>Performance</b>: supports 24 V input; completed schematic-to-PCB design and carried out drive performance testing and optimization.</p>
+<h3>Schematic / 3D Render</h3>
+<table>
+<tr><th>Schematic: ODrive FOC driver</th><th>3D render: three-phase full-bridge power board</th></tr>
+<tr><td>To be added · <code>imgs/img_22.png</code><br>STM32F407 + DRV8303 + three-phase full-bridge schematic</td><td>To be added · <code>imgs/img_23.png</code><br>PCB 3D render</td></tr>
+</table>
+
 <h2>Notes on Materials</h2>
 <p>This repository is for hardware project display. An illustrated showcase does not mean complete design source files are provided, nor that all projects use the same open-source license. Portfolio showcase content retains its original rights; third-party projects and materials remain under their original licenses.</p>
 <h2>Contact</h2>
