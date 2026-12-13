@@ -36,11 +36,24 @@
 
 > 点击图片可查看高清PCB设计图。
 
+**原理图**
+
+| USB 3.0 ReDriver 中继板（V1.0） |
+| :---: |
+| <a href="https://github.com/mnblzs/usb3-redriver-pi3eqx7502/blob/main/hardware/schematic.pdf"><img src="https://raw.githubusercontent.com/mnblzs/usb3-redriver-pi3eqx7502/main/hardware/schematic.svg" width="440" alt="USB 3.0 ReDriver 中继板原理图 V1.0，含 SSTX / SSRX 双向信号通路、VBUS 与 3V3 供电、拨码配置网络"></a> |
+| SSTX / SSRX 双向通路、VBUS 与 3V3 供电、拨码配置（点击看 PDF） |
+
 ## 02 · 下肢外骨骼硬件系统
 
 - 参与消费级下肢运动外骨骼硬件研发与系统集成，负责无刷关节电机电调模块、IMU 传感器、电机磁编码器等 PCB / FPC 硬件模块开发与优化，参与方案制定到样机制作等关键流程，了解外骨骼设备小型化与轻量化布局需求。
 - 协助推动产品由样品进入试量产阶段，输出硬件 BOM 与生产文件，对接 PCB 板厂与供料商并跟进生产流程；编写技术文档与 SOP，确保生产交付符合设计规范。
 - 负责单板硬件测试与可靠性测试，参与整机低功耗、效率及信号完整性（SI）等关键性能测试，输出测试报告并推动问题定位，完成硬件风险评估与优化方案攻关。
+
+### 原理图 / 3D 渲染
+
+| 原理图：关节电调与传感模块 | 3D 渲染：关节电调板 |
+| :---: | :---: |
+| 待补 · `imgs/img_20.png`<br>关节电调 / IMU / 磁编码器原理图 | 待补 · `imgs/img_21.png`<br>PCB 3D 渲染 |
 
 ## 03 · RoboMaster 步兵机器人
 
@@ -133,6 +146,12 @@
 - **电路设计**：12–24V 输入，集成缓启动与过压 / 过流保护；基于 DRV8303 设计栅极驱动，6 颗 NMOS 搭建三相全桥功率电路。
 - **信号处理**：霍尔传感器实现电机位置反馈，结合相电流采样与 CMSIS-DSP 运算实现有感 FOC 实时控制。
 - **性能指标**：支持 24V 输入，完成原理图到 PCB 设计并开展驱动性能测试与优化。
+
+### 原理图 / 3D 渲染
+
+| 原理图：ODrive FOC 驱动器 | 3D 渲染：三相全桥功率板 |
+| :---: | :---: |
+| 待补 · `imgs/img_22.png`<br>STM32F407 + DRV8303 + 三相全桥原理图 | 待补 · `imgs/img_23.png`<br>PCB 3D 渲染 |
 
 ## 资料说明
 
