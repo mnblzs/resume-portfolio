@@ -36,11 +36,24 @@ Email: [2030146103@qq.com](mailto:2030146103@qq.com) | QQ: 2030146103
 
 > Click an image to view the high-resolution PCB design.
 
+**Schematic**
+
+| USB 3.0 ReDriver board (V1.0) |
+| :---: |
+| <a href="https://github.com/mnblzs/usb3-redriver-pi3eqx7502/blob/main/hardware/schematic.pdf"><img src="https://raw.githubusercontent.com/mnblzs/usb3-redriver-pi3eqx7502/main/hardware/schematic.svg" width="440" alt="USB 3.0 ReDriver board schematic V1.0 showing bidirectional SSTX / SSRX lanes, VBUS and 3V3 rails, and strap configuration"></a> |
+| SSTX / SSRX bidirectional lanes, VBUS and 3V3 rails, strap configuration (click to open PDF) |
+
 ## 02 · Lower-Limb Exoskeleton Hardware System
 
 - Participated in hardware R&D and system integration for a consumer lower-limb motion exoskeleton; developed and optimized PCB / FPC hardware modules including brushless joint-motor ESCs, IMU sensors and motor magnetic encoders; took part in key stages from concept definition to prototype build, and gained an understanding of miniaturization and lightweight layout requirements for exoskeleton devices.
 - Helped move the product from prototype to trial production: produced the hardware BOM and manufacturing files, coordinated with PCB fab and component suppliers, followed up the production process, and wrote technical documentation and SOPs to ensure production deliveries matched design specifications.
 - Responsible for single-board hardware and reliability testing; participated in key system-level performance tests for low power consumption, efficiency and signal integrity (SI), produced test reports, drove fault localization, and completed hardware risk assessment and optimization work.
+
+### Schematic / 3D Render
+
+| Schematic: joint ESC and sensing modules | 3D render: joint ESC board |
+| :---: | :---: |
+| To be added · `imgs/img_20.png`<br>Joint ESC / IMU / magnetic encoder schematic | To be added · `imgs/img_21.png`<br>PCB 3D render |
 
 ## 03 · RoboMaster Infantry Robot
 
@@ -133,6 +146,12 @@ Email: [2030146103@qq.com](mailto:2030146103@qq.com) | QQ: 2030146103
 - **Circuit design**: 12–24 V input with soft-start and overvoltage / overcurrent protection; DRV8303-based gate driving and a three-phase full bridge built from six NMOS devices.
 - **Signal processing**: Hall sensors for motor position feedback, combined with phase-current sampling and CMSIS-DSP computation for real-time sensored FOC.
 - **Performance**: supports 24 V input; completed schematic-to-PCB design and carried out drive performance testing and optimization.
+
+### Schematic / 3D Render
+
+| Schematic: ODrive FOC driver | 3D render: three-phase full-bridge power board |
+| :---: | :---: |
+| To be added · `imgs/img_22.png`<br>STM32F407 + DRV8303 + three-phase full-bridge schematic | To be added · `imgs/img_23.png`<br>PCB 3D render |
 
 ## Notes on Materials
 
